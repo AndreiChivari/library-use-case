@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\bin\Debug\library-service-use-case.exe.config
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\bin\Debug\library-service-use-case.exe
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\bin\Debug\library-service-use-case.pdb
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\obj\Debug\library-service-use-case.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\obj\Debug\library-service-use-case.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\obj\Debug\library-service-use-case.exe
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\obj\Debug\library-service-use-case.pdb
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\library-service-use-case\obj\Debug\library-service-use-case.exe.config
